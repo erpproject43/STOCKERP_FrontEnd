@@ -8,7 +8,7 @@ import {
 import { Button, FormField } from "../components/ui.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useToast } from "../context/ToastContext.jsx";
-import { authService } from "../services/authservice.js";
+import { authService } from "../services/authService.js";
 
 function Logo({ light = false }) {
   return <Link to="/" className={`public-logo ${light ? "public-logo-light" : ""}`}><span className="brand-mark">S</span><strong>STOCKERP</strong></Link>;

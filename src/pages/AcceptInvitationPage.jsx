@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { Button, FormField } from "../components/ui.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
-import { authService } from "../services/authservice.js";
+import { authService } from "../services/authService.js";
 import { AuthFrame } from "./PublicPages.jsx";
 
 const EMPTY = { name: "", phone: "", password: "", passwordConfirm: "", company: "", taxId: "", address: "", companyPhone: "" };

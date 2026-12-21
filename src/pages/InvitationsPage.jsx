@@ -4,7 +4,7 @@ import { Button, DataTable } from "../components/ui.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { FormModal, InputField, SelectField } from "../modules/superadmin/FormModal.jsx";
 import { rows, useData } from "../modules/superadmin/shared.js";
-import { authService } from "../services/authservice.js";
+import { authService } from "../services/authService.js";
 
 const ROLE_LABELS = {
   Warehouse: "Warehouse Staff",

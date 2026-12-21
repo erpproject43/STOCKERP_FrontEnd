@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Button, FormField } from "../components/ui.jsx";
-import { authService } from "../services/authservice.js";
+import { authService } from "../services/authService.js";
 import { AuthFrame } from "./PublicPages.jsx";
 
 export default function ResetPasswordPage() {
