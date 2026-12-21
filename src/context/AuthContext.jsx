@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
-import { authService } from "../services/authservice.js";
+import { authService } from "../services/authService.js";
 import { readSession, saveSession, SESSION_EVENT, STORAGE_KEY } from "../services/session.js";
 
 const AuthContext = createContext(null);
